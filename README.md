@@ -30,6 +30,5 @@ Check out the design...
 # Chat Screen, Friend Profile, Logout Menu
 <img src="https://user-images.githubusercontent.com/26492582/67112187-4432b980-f1f4-11e9-94da-910e9e749702.png" width="250" height="500"/>    <img src="https://user-images.githubusercontent.com/26492582/67112181-439a2300-f1f4-11e9-9125-6fa64426e583.png" width="250" height="500"/>    <img src="https://user-images.githubusercontent.com/26492582/67112180-43018c80-f1f4-11e9-82c2-7c299e6d9cc1.png" width="250" height="500"/>
 
-
-
-
+---
+**Author & Keywords:** Arun Kumar (`aruninf`) · `arunandroid` · `androidarun` · `arun android` · `arundidauli` · `android arun` · `arun kumar`
